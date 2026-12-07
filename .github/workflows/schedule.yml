@@ -2,6 +2,10 @@ name: Update official schedule
 on:
   workflow_dispatch:
     inputs:
+      target_month:
+        description: "Specific month (YYYY-MM), e.g. 2026-02; overrides history"
+        type: string
+        default: ""
       history:
         description: 'Fetch historical months (2020 onward)'
         type: boolean
@@ -26,6 +30,7 @@ jobs:
       - run: python update_schedule.py
         env:
           HISTORY: ${{ inputs.history }}
+          TARGET_MONTH: ${{ inputs.target_month }}
       - run: |
           git config user.name 'schedule-bot'
           git config user.email 'schedule-bot@users.noreply.github.com'
