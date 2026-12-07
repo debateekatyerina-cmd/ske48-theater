@@ -1,0 +1,34 @@
+name: Update official schedule
+on:
+  workflow_dispatch:
+    inputs:
+      history:
+        description: 'Fetch historical months (2020 onward)'
+        type: boolean
+        default: true
+  schedule:
+    - cron: '0 21 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: schedule-update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests beautifulsoup4
+      - run: python update_schedule.py
+        env:
+          HISTORY: ${{ inputs.history }}
+      - run: |
+          git config user.name 'schedule-bot'
+          git config user.email 'schedule-bot@users.noreply.github.com'
+          git add schedule.json
+          git diff --cached --quiet || git commit -m 'Update official schedule'
+          git push
