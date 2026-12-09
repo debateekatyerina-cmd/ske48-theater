@@ -36,11 +36,15 @@ def detail_fields(detail, item):
         match=re.match(r'^\s*(?:[■●◆]\s*)?(?:[【〖〔\[〈《(]\s*(?:出演\s*)?メンバー\s*[】〗〕\]〉》)]\s*[:：]?|(?:出演\s*)?メンバー\s*[:：]|出演\s*メンバー\s*$)\s*(.*)$',line)
         if not match: continue
         names=match[1].strip() or (lines[i+1] if i+1<len(lines) else '')
+        if re.match(r'^(?:SKE48\s*)?全メンバー(?:\s|※|[（(]|$)', names):
+            item['members']=[names];break
         members=[x.strip() for x in re.split(r'[・、,，]',names) if x.strip()]
         if valid_members(members):
             item['members']=members;break
 
 def valid_members(members):
+    if len(members or []) == 1 and re.match(r'^(?:SKE48\s*)?全メンバー(?:\s|※|[（(]|$)', members[0]):
+        return True
     return bool(members) and all(re.fullmatch(r'[一-龯々〆〇ぁ-ゖァ-ヺー𠮷髙﨑]{2,12}',x) and x not in {'ブログ','メンバー','出演メンバー','チケット','プロフィール','スケジュール'} for x in members)
 
 def month(y,m):
