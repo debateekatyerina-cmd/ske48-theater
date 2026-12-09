@@ -21352,7 +21352,25 @@
       "special": "",
       "time": "16:00",
       "status": "scheduled",
-      "source": "https://ske48.co.jp/schedule/detail/53913"
+      "source": "https://ske48.co.jp/schedule/detail/53913",
+      "members": [
+        "熊崎晴香",
+        "井田玲音名",
+        "太田愛恵",
+        "川村昇子",
+        "久保田怜",
+        "雲井沙菜",
+        "桒原椿",
+        "近藤海琴",
+        "桜井愛莉咲",
+        "佐々木希美",
+        "立花菖",
+        "田村真悠",
+        "聖遥花",
+        "福原心春",
+        "宮本倫花",
+        "横井志穂"
+      ]
     },
     {
       "title": "SKE48 ミッドナイト公演2025 真夜中の学校のひ・み・つ♡",
@@ -21360,7 +21378,19 @@
       "special": "",
       "time": "23:30",
       "status": "scheduled",
-      "source": "https://ske48.co.jp/schedule/detail/53914"
+      "source": "https://ske48.co.jp/schedule/detail/53914",
+      "members": [
+        "相川暖花",
+        "石黒友月",
+        "伊藤実希",
+        "篠原京香",
+        "青木莉樺",
+        "浅井裕華",
+        "井田玲音名",
+        "上村亜柚香",
+        "仲村和泉",
+        "西井美桜"
+      ]
     }
   ],
   "2025-05-05": [
@@ -21370,7 +21400,21 @@
       "special": "30時間TV 2025(アイドル研究部)",
       "time": "11:30",
       "status": "scheduled",
-      "source": "https://ske48.co.jp/schedule/detail/53915"
+      "source": "https://ske48.co.jp/schedule/detail/53915",
+      "members": [
+        "伊藤虹々美",
+        "杉本りいな",
+        "原優寧",
+        "山村さくら",
+        "奥野心羽",
+        "篠原京香",
+        "大村杏",
+        "河村優愛",
+        "森本くるみ",
+        "倉本羽菜",
+        "長谷川雅",
+        "松川みゆ"
+      ]
     },
     {
       "title": "30時間TV2025 ～春の大文化祭 SKE(サカエ)の桜はまだ満開！！～ グランドフィナーレ",
@@ -21388,22 +21432,7 @@
       "special": "鈴木愛菜生誕祭",
       "time": "17:00",
       "status": "scheduled",
-      "source": "https://ske48.co.jp/schedule/detail/53859",
-      "members": [
-        "メンバー： 青木莉樺",
-        "赤堀君江",
-        "浅井裕華",
-        "井田玲音名",
-        "大村杏",
-        "上村亜柚香",
-        "河村優愛",
-        "鈴木愛菜",
-        "中坂美祐",
-        "仲村和泉",
-        "西井美桜",
-        "森本くるみ",
-        "長谷川雅"
-      ]
+      "source": "https://ske48.co.jp/schedule/detail/53859"
     }
   ],
   "2025-05-07": [
