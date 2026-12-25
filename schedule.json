@@ -30371,5 +30371,116 @@
         "矢島凪"
       ]
     }
+  ],
+  "2027-01-11": [
+    {
+      "title": "井上瑠夏ソロ公演〜アイドルになれてよかった♡〜",
+      "team": "",
+      "special": "",
+      "time": "17:00",
+      "status": "scheduled",
+      "source": "https://ske48.co.jp/schedule/detail/61190",
+      "members": [
+        "井上瑠夏"
+      ]
+    }
+  ],
+  "2027-01-12": [
+    {
+      "title": "シアターの女神",
+      "team": "Team KⅡ",
+      "special": "",
+      "time": "18:30",
+      "status": "scheduled",
+      "source": "https://ske48.co.jp/schedule/detail/61191",
+      "members": [
+        "荒野姫楓",
+        "伊藤実希",
+        "井上瑠夏",
+        "奥野心羽",
+        "鎌田菜月",
+        "川村昇子",
+        "北川愛乃",
+        "雲井紗菜",
+        "倉本羽菜",
+        "近藤海琴",
+        "佐藤佳穂",
+        "松本慈子"
+      ]
+    }
+  ],
+  "2027-01-13": [
+    {
+      "title": "2027年二十歳のつどい劇場イベント",
+      "team": "",
+      "special": "",
+      "time": "19:00",
+      "status": "scheduled",
+      "source": "https://ske48.co.jp/schedule/detail/61192"
+    }
+  ],
+  "2027-01-14": [
+    {
+      "title": "TOKAI RADIO 公開収録「SKE48の作戦会議～第四回～」公開収録",
+      "team": "",
+      "special": "",
+      "time": "19:00",
+      "status": "scheduled",
+      "source": "https://ske48.co.jp/schedule/detail/61206",
+      "members": [
+        "伊藤実希",
+        "篠原京香",
+        "井田玲音名",
+        "大村杏"
+      ]
+    }
+  ],
+  "2027-01-15": [
+    {
+      "title": "RESET",
+      "team": "Team E",
+      "special": "鈴木愛菜生誕祭",
+      "time": "18:30",
+      "status": "scheduled",
+      "source": "https://ske48.co.jp/schedule/detail/61233",
+      "members": [
+        "赤堀君江",
+        "浅井裕華",
+        "井田玲音名",
+        "太田彩夏",
+        "太田愛恵",
+        "大村杏",
+        "河村優愛",
+        "鈴木愛菜",
+        "中坂美祐",
+        "西井美桜",
+        "長谷川雅",
+        "森本くるみ"
+      ]
+    }
+  ],
+  "2027-01-16": [
+    {
+      "title": "制服の芽",
+      "team": "",
+      "special": "",
+      "time": "17:00",
+      "status": "scheduled",
+      "source": "https://ske48.co.jp/schedule/detail/61246",
+      "members": [
+        "杉本りいな",
+        "伊藤実希",
+        "奥野心羽",
+        "鎌田菜月",
+        "川村昇子",
+        "久保田怜",
+        "倉本羽菜",
+        "松本慈子",
+        "宮本倫花",
+        "太田愛恵",
+        "中坂美祐",
+        "西井美桜"
+      ]
+    }
   ]
 }
